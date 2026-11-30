@@ -10,8 +10,11 @@ The macOS installer stores the key as:
 - Keychain service: `agentrouter-codex`
 - Keychain account: `codex`
 
-The public configuration contains only a command that asks macOS Keychain for
-the secret when Codex needs it.
+The Windows installer stores the key in `%USERPROFILE%\.codex\agentrouter-key.dpapi`,
+encrypted with Windows DPAPI so only the same Windows user can decrypt it.
+
+The public configuration contains only a command that asks macOS Keychain (or
+PowerShell, on Windows) for the secret when Codex needs it.
 
 ## Before recording a tutorial
 

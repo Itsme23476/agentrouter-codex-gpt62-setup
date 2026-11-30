@@ -1,14 +1,18 @@
-# Copy-paste setup prompt
+# Copy-paste setup prompts
+
+There are two prompts: **macOS** first, **Windows** second. On Windows, simply copy the second prompt.
+
+## macOS prompt
 
 Paste everything below into a **new Codex task in the ChatGPT desktop app on
 macOS**. The task must have local computer and Terminal access.
 
 ---
 
-Help me install the AgentRouter GPT-6 Astra Codex configuration from this
+Help me install the AgentRouter GPT-6.2 Astra Codex configuration from this
 repository:
 
-https://github.com/Itsme23476/agentrouter-codex-desktop-setup
+https://github.com/Itsme23476/agentrouter-codex-gpt62-setup
 
 Configure only Codex mode inside the ChatGPT desktop app. Do not attempt to
 redirect ordinary ChatGPT Chat or Work, and do not change or sign me out of my
@@ -78,7 +82,7 @@ Interpret test results carefully:
 Finish by explaining how to see the configured model: fully quit the ChatGPT
 desktop app with Command-Q, reopen it, select Codex, start a new local task,
 and use the model/reasoning control beneath the message box. If Advanced is
-available, use it to select Astra / GPT-6 Astra (`gpt-6-astra`). Check the current
+available, use it to select GPT-6.2 Astra (`gpt-6.2-astra`). Check the current
 official model-selection instructions rather than inventing an AgentRouter
 button. AgentRouter is the configured provider, not a separate model name;
 the model label alone does not verify the provider. Existing tasks may retain
@@ -97,3 +101,58 @@ At the end, tell me:
 
 Proceed autonomously, stopping only when I must enter the API key, approve a
 macOS permission, or resolve a genuine conflict in the current documentation.
+
+---
+
+## Windows prompt
+
+Paste everything below into a **new Codex task in the ChatGPT desktop app on
+Windows**. The task must have local computer and PowerShell access.
+
+---
+
+Help me install the AgentRouter GPT-6.2 Astra Codex configuration on this
+Windows PC from this repository:
+
+https://github.com/Itsme23476/agentrouter-codex-gpt62-setup
+
+Configure only Codex mode inside the ChatGPT desktop app. Do not attempt to
+redirect ordinary ChatGPT Chat or Work, and do not change or sign me out of my
+ChatGPT subscription.
+
+Before doing anything, read the repository README, scripts and security notes,
+and verify the current official OpenAI documentation for custom Codex model
+providers and command-backed authentication, plus AgentRouter's current
+instructions and System Notice. If anything material conflicts with the
+repository, stop and explain the difference before installing. Also check that
+`gpt-6.2-astra` is in AgentRouter's current model list; if it is not, stop and
+tell me.
+
+You have permission to:
+
+1. Check that Python 3.11+ and Codex are installed.
+2. Clone the repository into a user-owned folder if it is not already present.
+3. Run `powershell -ExecutionPolicy Bypass -File .\scripts\install-windows.ps1`
+   in a visible PowerShell window, so I can type `y` and then paste my key into
+   its hidden prompt myself.
+4. Run `.\scripts\status-windows.ps1` and one harmless connectivity test with
+   `.\scripts\test-windows.ps1`.
+
+Security requirements:
+
+- Never ask me to paste the API key into this conversation.
+- Never print, echo, log or inspect the API key or the encrypted key file.
+- Let me enter it only into the installer's hidden PowerShell prompt.
+- Never put it in `config.toml`, a profile script, an environment variable, an
+  environment file or the Git repository.
+
+Interpret the test the same way as on macOS: `AGENTROUTER_OK` means it works,
+`401` means an authentication or supported-client problem, and `402` "Budget
+pool quota has been exhausted" means it is installed but AgentRouter's shared
+pool is empty right now; check the System Notice, tell me the next release time
+in my timezone, and do not retry repeatedly.
+
+At the end, tell me whether the configuration and encrypted key are present,
+which provider, endpoint and model Codex selected, the test result, the exact
+backup path, how to roll back with `.\scripts\rollback-windows.ps1`, and that I
+need to fully quit and reopen the ChatGPT desktop app.

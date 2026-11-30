@@ -14,7 +14,7 @@
 
 1. Explain that this changes Codex mode, not ordinary ChatGPT Chat.
 2. Explain the third-party privacy and billing implications.
-3. Clone the repository.
+3. Clone the repository (on Windows, use the PowerShell commands in the README).
 4. Run the installer.
 5. Pause or crop the recording while entering the API key.
 6. Run the status check.
@@ -22,7 +22,7 @@
 8. Explain successful, `401` and `402` outcomes.
 9. Restart the desktop app and open a new Codex task.
 10. Show the model/reasoning control below the message box and **Advanced**, if
-    present, to choose Astra / GPT-6 Astra. Explain that AgentRouter is the
+    present, to choose GPT-6.2 Astra. Explain that AgentRouter is the
     configured provider and may not appear in the model's label.
 11. If the pool is empty, label the result “installed; generation unavailable”
     and demonstrate the controls without repeatedly sending requests. Do not
