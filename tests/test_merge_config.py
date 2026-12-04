@@ -15,7 +15,7 @@ class MergeConfigTests(unittest.TestCase):
     def test_empty_config(self):
         result = merge_config("")
         parsed = tomllib.loads(result)
-        self.assertEqual(parsed["model"], "gpt-6.2-astra")
+        self.assertEqual(parsed["model"], "gpt-6.2-sol")
         self.assertEqual(parsed["model_provider"], "agentrouter")
 
     def test_preserves_unrelated_settings(self):
@@ -35,7 +35,7 @@ wire_api = \"responses\"
         self.assertEqual(parsed["approval_policy"], "on-request")
         self.assertTrue(parsed["features"]["web_search"])
         self.assertEqual(parsed["model_providers"]["other"]["name"], "Other")
-        self.assertEqual(parsed["model"], "gpt-6.2-astra")
+        self.assertEqual(parsed["model"], "gpt-6.2-sol")
 
     def test_replaces_existing_agentrouter_section(self):
         original = """model = \"old-model\"
@@ -66,7 +66,7 @@ inherit = \"core\"
     def test_model_is_listed_under_provider(self):
         parsed = tomllib.loads(merge_config(""))
         models = parsed["model_providers"]["agentrouter"]["models"]
-        self.assertEqual(models["gpt-6.2-astra"]["name"], "GPT-6.2 Astra")
+        self.assertEqual(models["gpt-6.2-sol"]["name"], "GPT-6.2 Sol")
         self.assertEqual(parsed["model_providers"]["agentrouter"]["auth"]["command"], "/usr/bin/security")
 
     def test_windows_dpapi_auth(self):

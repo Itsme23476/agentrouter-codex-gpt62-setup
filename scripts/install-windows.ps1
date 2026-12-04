@@ -1,4 +1,4 @@
-# AgentRouter GPT-6.2 Astra setup for Codex on Windows.
+# AgentRouter GPT-6.2 Sol setup for Codex on Windows.
 # Run from the repository folder:
 #   powershell -ExecutionPolicy Bypass -File .\scripts\install-windows.ps1
 $ErrorActionPreference = 'Stop'
@@ -35,7 +35,7 @@ if (-not (Get-Command codex -ErrorAction SilentlyContinue)) {
     exit 1
 }
 
-Write-Host 'AgentRouter GPT-6.2 Astra setup for Codex (Windows)'
+Write-Host 'AgentRouter GPT-6.2 Sol setup for Codex (Windows)'
 Write-Host "Configuration: $ConfigPath"
 Write-Host ''
 Write-Host 'Your existing configuration will be validated and backed up before editing.'

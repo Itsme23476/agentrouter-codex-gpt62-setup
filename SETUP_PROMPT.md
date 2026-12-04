@@ -9,7 +9,7 @@ macOS**. The task must have local computer and Terminal access.
 
 ---
 
-Help me install the AgentRouter GPT-6.2 Astra Codex configuration from this
+Help me install the AgentRouter GPT-6.2 Sol Codex configuration from this
 repository:
 
 https://github.com/Itsme23476/agentrouter-codex-gpt62-setup
@@ -82,7 +82,7 @@ Interpret test results carefully:
 Finish by explaining how to see the configured model: fully quit the ChatGPT
 desktop app with Command-Q, reopen it, select Codex, start a new local task,
 and use the model/reasoning control beneath the message box. If Advanced is
-available, use it to select GPT-6.2 Astra (`gpt-6.2-astra`). Check the current
+available, use it to select GPT-6.2 Sol (`gpt-6.2-sol`). Check the current
 official model-selection instructions rather than inventing an AgentRouter
 button. AgentRouter is the configured provider, not a separate model name;
 the model label alone does not verify the provider. Existing tasks may retain
@@ -111,7 +111,7 @@ Windows**. The task must have local computer and PowerShell access.
 
 ---
 
-Help me install the AgentRouter GPT-6.2 Astra Codex configuration on this
+Help me install the AgentRouter GPT-6.2 Sol Codex configuration on this
 Windows PC from this repository:
 
 https://github.com/Itsme23476/agentrouter-codex-gpt62-setup
@@ -125,7 +125,7 @@ and verify the current official OpenAI documentation for custom Codex model
 providers and command-backed authentication, plus AgentRouter's current
 instructions and System Notice. If anything material conflicts with the
 repository, stop and explain the difference before installing. Also check that
-`gpt-6.2-astra` is in AgentRouter's current model list; if it is not, stop and
+`gpt-6.2-sol` is in AgentRouter's current model list; if it is not, stop and
 tell me.
 
 You have permission to:

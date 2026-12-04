@@ -15,8 +15,8 @@ import time
 import tomllib
 
 
-MODEL_ID = "gpt-6.2-astra"
-MODEL_NAME = "GPT-6.2 Astra"
+MODEL_ID = "gpt-6.2-sol"
+MODEL_NAME = "GPT-6.2 Sol"
 
 # macOS: the key lives in Keychain and Codex asks for it on demand.
 KEYCHAIN_AUTH = """command = \"/usr/bin/security\"

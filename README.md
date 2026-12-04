@@ -1,7 +1,7 @@
-# AgentRouter GPT-6.2 Astra setup for Codex (macOS and Windows)
+# AgentRouter GPT-6.2 Sol setup for Codex (macOS and Windows)
 
 Configure the **Codex mode inside the ChatGPT desktop app** to use
-`gpt-6.2-astra` through [AgentRouter](https://agentrouter.org/), while keeping the
+`gpt-6.2-sol` through [AgentRouter](https://agentrouter.org/), while keeping the
 normal ChatGPT experience and subscription unchanged.
 
 > [!IMPORTANT]
@@ -19,7 +19,7 @@ AgentRouter.
 - Validates the existing `~/.codex/config.toml` before changing it.
 - Creates a timestamped backup in `~/.codex/backups/`.
 - Preserves unrelated Codex settings.
-- Configures AgentRouter's Responses-compatible endpoint and `gpt-6.2-astra`.
+- Configures AgentRouter's Responses-compatible endpoint and `gpt-6.2-sol`.
 - Opens a hidden-input prompt and stores the API key in macOS Keychain, or on
   Windows in a file encrypted with DPAPI for your Windows user only.
 - On macOS, keeps the configuration file private with `0600` permissions.
@@ -59,7 +59,7 @@ Check the local settings, then test the connection once:
 ./scripts/test-macos.sh
 ```
 
-Confirm the status output shows model `gpt-6.2-astra`, provider `agentrouter`,
+Confirm the status output shows model `gpt-6.2-sol`, provider `agentrouter`,
 base URL `https://agentrouter.org/v1`, command-backed authentication configured,
 and a present Keychain entry. A present Keychain entry alone does not confirm
 that the provider settings were applied.
@@ -108,11 +108,11 @@ You can load the installed configuration even while AgentRouter's pool is empty:
    their original provider.
 3. Click the **model and reasoning control beneath the message box**.
 4. If your version shows **Advanced**, open it to choose a specific model.
-   Look for **GPT-6.2 Astra** (`gpt-6.2-astra`), the configured default.
+   Look for **GPT-6.2 Sol** (`gpt-6.2-sol`), the configured default.
 
 The exact labels and available controls vary by app version and rollout; see
 [OpenAI's model-selection guide](https://learn.chatgpt.com/docs/models#choose-a-model).
-AgentRouter is the provider selected in the configuration, while GPT-6.2 Astra
+AgentRouter is the provider selected in the configuration, while GPT-6.2 Sol
 is the model. Do not expect a separate model named “AgentRouter” or assume
 the model label alone proves which provider is active. Use the status check
 to inspect the saved provider; the CLI test prints the provider it actually uses.
@@ -178,7 +178,6 @@ warnings, missing commands and rollback recovery.
 - [OpenAI: Advanced Codex configuration](https://learn.chatgpt.com/docs/config-file/config-advanced)
 - [OpenAI: Codex configuration reference](https://learn.chatgpt.com/docs/config-file/config-reference)
 - [OpenAI: Choose a model in the desktop app](https://learn.chatgpt.com/docs/models#choose-a-model)
-- [OpenAI: GPT-6.2 Astra model](https://developers.openai.com/api/docs/models/gpt-6.2-astra)
 - [AgentRouter](https://agentrouter.org/)
 
 ## License

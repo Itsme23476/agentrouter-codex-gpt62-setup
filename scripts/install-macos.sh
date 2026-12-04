@@ -29,7 +29,7 @@ if [[ ! -x /usr/bin/security ]]; then
   exit 1
 fi
 
-echo "AgentRouter GPT-6.2 Astra setup for Codex"
+echo "AgentRouter GPT-6.2 Sol setup for Codex"
 echo "Configuration: $CONFIG_PATH"
 echo
 echo "Your existing configuration will be validated and backed up before editing."

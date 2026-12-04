@@ -26,7 +26,7 @@ active in the AgentRouter console and that Codex is a supported client.
 ## Model catalog warning
 
 Some AgentRouter `/models` responses may not match the model-catalog shape that
-Codex expects. The installer declares `gpt-6.2-astra` explicitly, so Codex can
+Codex expects. The installer declares `gpt-6.2-sol` explicitly, so Codex can
 still select it. A catalog warning is not necessarily a failed generation;
 check the final HTTP or test result.
 Explicit model selection does not guarantee that the desktop dropdown will
@@ -43,7 +43,7 @@ available:
 codex --version
 ```
 
-Use the newest Codex CLI available; older versions may not know GPT-6.2 Astra.
+Use the newest Codex CLI available; older versions may not know GPT-6.2 Sol.
 
 ## Python is too old
 
@@ -56,7 +56,7 @@ Fully quit the ChatGPT desktop app, reopen it and start a new Codex task.
 Existing tasks may retain the provider selected when they were created.
 
 In the new local Codex task, click the model/reasoning control below the message
-box and open **Advanced**, if available, to select **GPT-6.2 Astra**.
+box and open **Advanced**, if available, to select **GPT-6.2 Sol**.
 AgentRouter is configured as the provider; this setup does not add a separate
 “AgentRouter” model or a provider-switching button. UI labels vary by version;
 see [OpenAI's model guide](https://learn.chatgpt.com/docs/models#choose-a-model).

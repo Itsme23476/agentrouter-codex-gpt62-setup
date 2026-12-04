@@ -37,7 +37,7 @@ try {
 
     if ($output -match 'AGENTROUTER_OK' -and $codexStatus -eq 0) {
         Write-Host ''
-        Write-Host 'SUCCESS: Codex received a GPT-6.2 Astra response through AgentRouter.'
+        Write-Host 'SUCCESS: Codex received a GPT-6.2 Sol response through AgentRouter.'
         exit 0
     }
     if ($output -match '402|Budget pool quota has been exhausted') {

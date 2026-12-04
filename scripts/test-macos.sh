@@ -40,7 +40,7 @@ codex_status=${PIPESTATUS[0]}
 
 if grep -q "AGENTROUTER_OK" "$OUTPUT_FILE" && [[ $codex_status -eq 0 ]]; then
   echo
-  echo "SUCCESS: Codex received a GPT-6.2 Astra response through AgentRouter."
+  echo "SUCCESS: Codex received a GPT-6.2 Sol response through AgentRouter."
   exit 0
 fi
 
